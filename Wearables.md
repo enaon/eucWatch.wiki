@@ -1,11 +1,11 @@
-# Watches 
+# P8
+## 
 
-## P8
 
-## P22
+# P22
+## 
+# Pinetime
 
-## Pinetime
+# DK08
 
-## DK08
-
-## DSD6
+# DSD6
