@@ -10,7 +10,7 @@ The project uses Espruino images build by Fanoush. Please check this page from t
 4. Scan for the watch using daflasher, select the dfutarg device, this is the watch now.
 5. Select "do dfu update".
 6. Check the "use nordic" and uncheck the "toggle Bluetooth".
-7. Press select, choose the latest step4 espruino image you downloaded.
+7. Press select, choose the latest step4 espruino image you downloaded from this site.
 
 after upload is finished, the watch will restart and run the scripts, done.
 
