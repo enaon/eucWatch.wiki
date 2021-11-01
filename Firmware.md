@@ -1,6 +1,6 @@
 # Info
 
-The project uses Espruino images build by Fanoush. Please check this page from time to time for new firmware image and upgrade. 
+The project uses Espruino images build by Fanoush. Please check this page from time to time for new firmware image. 
 
 > **1/11/2021** -NEW 2.10 image is allowing for more free ram, please **upgrade**
 > 
