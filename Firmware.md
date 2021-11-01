@@ -2,7 +2,7 @@
 
 The project uses Espruino images build by Fanoush. Please check this page from time to time for new firmware image and upgrade. 
 
-> **1/11/2021 -NEW 2.10 image is allowing for more free ram, please ( [**upgrade**](https://github.com/enaon/eucWatch/wiki/Firmware) )
+> **1/11/2021** -NEW 2.10 image is allowing for more free ram, please ( [**upgrade**](https://github.com/enaon/eucWatch/wiki/Firmware) )
 > 
 > [**Step4 P8 file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-espruino_2v10.158_p8_SDK12_SD30_SPIFLASH4M.zip)   or   [**Step4 P22/Pinetime file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-espruino_2v10.158_p22_SDK12_SD30_SPIFLASH4M.zip)
 
