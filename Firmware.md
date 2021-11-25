@@ -19,3 +19,6 @@ The project uses Espruino images build by Fanoush. Please check this page from t
 
 after upload is finished, the watch will restart and run the scripts, done.
 
+
+> ** NOTICE: If the screen remains black after the upload is finished, please go to the loader and do and "install all apps" from the installer tab. 
+
