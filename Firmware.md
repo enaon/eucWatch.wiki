@@ -2,9 +2,9 @@
 
 The project uses Espruino images build by Fanoush. Please check this page from time to time for new firmware image. 
 
-> **1/11/2021** -NEW 2.10 image is allowing for more free ram, please **upgrade**
+> **7/1/2022** ->NEW 2.12 image offers inmotion v12 support, please **upgrade**
 > 
-> [**Step4 P8 file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-espruino_2v10.215_p8_SDK12_SD30_SPIFLASH4M.zip)   or   [**Step4 P22/Pinetime file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-espruino_2v10.158_p22_SDK12_SD30_SPIFLASH4M.zip)
+> [**Step4 P8 file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-78mtu-3150vars-espruino_2v12.98_p8_SDK12_SD30_SPIFLASH4M.zip)   or   [**Step4 P22/Pinetime file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-78mtu-3150vars-espruino_2v12.98_p22_SDK12_SD30_SPIFLASH4M.zip)
 
 
 # Espruino image Upgrade
