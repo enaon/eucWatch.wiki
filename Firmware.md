@@ -2,7 +2,7 @@
 
 The project uses Espruino images build by Fanoush. Please check this page from time to time for new firmware image. 
 
-> **9/9/2022** ->NEW 2.14 image, please **upgrade**
+> **7/9/2022** ->NEW 2.14 image, please **upgrade**
 >
 > **7/1/2022** ->NEW 2.12 image offers inmotion v12 support, please **upgrade**
 > 
