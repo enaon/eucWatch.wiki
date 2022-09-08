@@ -6,7 +6,7 @@ The project uses Espruino images build by Fanoush. Please check this page from t
 >
 > **7/1/2022** ->NEW 2.12 image offers inmotion v12 support, please **upgrade**
 > 
-> [**Step4 P8 file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-espruino_2v14_eucWatch_P8.zip)   or   [**Step4 P22 file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-espruino_2v14_eucWatch_P22.zipp)
+> [**Step4 P8 file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-espruino_2v14_eucWatch_P8.zip)   or   [**Step4 P22 file**](https://github.com/enaon/eucWatch/raw/main/tools/hackme/step4-espruino_2v14_eucWatch_P22.zip)
 
 
 # Espruino image Upgrade
